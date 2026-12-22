@@ -13,9 +13,9 @@
 <!-- PROGRESS:START -->
 | 난이도 (Level) | 푼 문제 수 (Solved) |
 | --- | --- |
-| Lv2 | 4 |
+| Lv2 | 5 |
 | Lv3 | 28 |
-| **합계 (Total)** | **32** |
+| **합계 (Total)** | **33** |
 <!-- PROGRESS:END -->
 
 ---
